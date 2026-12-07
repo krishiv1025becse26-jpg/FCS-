@@ -1,0 +1,8 @@
+#!/bin/bash
+mkdir -p demo
+cd demo
+echo "first file" > a.txt
+cp a.txt c.txt
+ls
+cd ..
+rm -rf demo

@@ -1,0 +1,10 @@
+#!/bin/bash
+mkdir -p demo
+cd demo
+mkdir gitlab
+cd gitlab
+echo "Hello Git" > readme.txt
+cat readme.txt
+cd ..
+cd ..
+rm -rf demo

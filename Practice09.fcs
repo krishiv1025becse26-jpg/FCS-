@@ -1,0 +1,4 @@
+#!/bin/bash
+mkdir lab
+ls -d lab
+rmdir lab

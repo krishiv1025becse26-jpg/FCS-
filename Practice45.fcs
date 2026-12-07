@@ -1,0 +1,13 @@
+#!/bin/bash
+mkdir -p demo
+cd demo
+mkdir gitlab
+cd gitlab
+git init -b main
+git config user.name "Pransh Jindal"
+git config user.email "your-email@example.com"
+git remote add origin https://github.com/<user>/<repo>.git
+git remote -v
+cd ..
+cd ..
+rm -rf demo

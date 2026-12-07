@@ -1,0 +1,11 @@
+#!/bin/bash
+mkdir -p demo
+cd demo
+mkdir gitlab
+cd gitlab
+git init -b main
+git config user.name "Pransh Jindal"
+git config user.name
+cd ..
+cd ..
+rm -rf demo

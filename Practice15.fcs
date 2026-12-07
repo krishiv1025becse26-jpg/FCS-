@@ -1,0 +1,7 @@
+#!/bin/bash
+mkdir -p demo
+cd demo
+echo "first file" > a.txt
+cat a.txt
+cd ..
+rm -rf demo

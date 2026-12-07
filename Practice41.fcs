@@ -1,0 +1,16 @@
+#!/bin/bash
+mkdir -p demo
+cd demo
+mkdir gitlab
+cd gitlab
+git init -b main
+git config user.name "Pransh Jindal"
+git config user.email "your-email@example.com"
+echo "Hello Git" > readme.txt
+git add readme.txt
+git commit -m "Initial commit"
+echo "Second line" >> readme.txt
+cat readme.txt
+cd ..
+cd ..
+rm -rf demo

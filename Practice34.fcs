@@ -1,0 +1,10 @@
+#!/bin/bash
+mkdir -p demo
+cd demo
+mkdir gitlab
+cd gitlab
+git init -b main
+ls -a
+cd ..
+cd ..
+rm -rf demo

@@ -1,0 +1,8 @@
+#!/bin/bash
+mkdir -p demo
+cd demo
+echo "first line" > b.txt
+echo "second line" >> b.txt
+head -1 b.txt
+cd ..
+rm -rf demo

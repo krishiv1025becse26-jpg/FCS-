@@ -1,0 +1,3 @@
+#!/bin/bash
+command -v htop > /dev/null || sudo apt install -y htop
+htop

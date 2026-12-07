@@ -1,0 +1,6 @@
+#!/bin/bash
+mkdir lab
+cd lab
+pwd
+cd ..
+rmdir lab

@@ -1,0 +1,8 @@
+#!/bin/bash
+mkdir -p demo
+cd demo
+mkdir -p project/src
+rmdir project/src
+ls -R project
+cd ..
+rm -rf demo

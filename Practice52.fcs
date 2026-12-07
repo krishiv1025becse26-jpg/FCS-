@@ -1,0 +1,3 @@
+#!/bin/bash
+command -v iostat > /dev/null || sudo apt install -y sysstat
+iostat

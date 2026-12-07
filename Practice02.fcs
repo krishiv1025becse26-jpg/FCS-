@@ -1,0 +1,8 @@
+practice1: Practice1.fcs
+	gcc -x c Practice1.fcs -o practice1
+
+run: practice1
+	./practice1
+
+clean:
+	rm -f practice1

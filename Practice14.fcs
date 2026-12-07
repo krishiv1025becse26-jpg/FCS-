@@ -1,0 +1,8 @@
+#!/bin/bash
+mkdir -p demo
+cd demo
+echo "temporary file" > c.txt
+mv c.txt d.txt
+ls
+cd ..
+rm -rf demo

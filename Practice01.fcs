@@ -1,0 +1,7 @@
+#include <stdio.h>
+
+int main(void) {
+    printf("Hello, Krishiv Gupta!\n");
+    printf("Roll No: 2610991025\n");
+    return 0;
+}

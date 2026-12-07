@@ -1,0 +1,36 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+
+/* print VmSize and VmRSS of this process from /proc/self/status */
+void show_usage(const char *label) {
+    char line[256];
+    FILE *f = fopen("/proc/self/status", "r");
+    printf("%s\n", label);
+    while (fgets(line, sizeof line, f))
+        if (!strncmp(line, "VmSize", 6) || !strncmp(line, "VmRSS", 5))
+            printf("   %s", line);
+    fclose(f);
+}
+
+int main(void) {
+    printf("Initial program break : %p\n", sbrk(0));
+    show_usage("Before allocation:");
+
+    size_t size = 50 * 1024 * 1024;           /* 50 MB */
+    char *p = malloc(size);                   /* allocate memory */
+    printf("malloc(50 MB) address : %p\n", (void *)p);
+    show_usage("After malloc (allocated, not yet used):");
+
+    memset(p, 'A', size);                     /* touch every page */
+    show_usage("After memset (allocated and used):");
+
+    void *old = sbrk(4096);                   /* grow heap by 4 KB */
+    printf("sbrk(4096) returned   : %p\n", old);
+    printf("New program break     : %p\n", sbrk(0));
+
+    free(p);
+    show_usage("After free:");
+    return 0;
+}
